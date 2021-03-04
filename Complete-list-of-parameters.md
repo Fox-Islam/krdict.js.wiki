@@ -12,10 +12,10 @@ Optional`:
 - `translationLanguage`: The language the result should be translated to ([TranslationLanguage](#translation-language) | [TranslationLanguage](#translation-language)[], default `'all'`)
 - `detailedSearch`: Whether to search in detail (`boolean`, default `false`)
 - `searchTargetType`: Where to search in ([SearchTargetType](#search-target-type), default `'vocabulary'`)
-- `requestLanguage`: If the search target type is 'original', use this language to search by ([RequestLanguage](#request-language), default `'all'`)
+- `targetLanguage`: If the search target type is 'original language', use this language to search by ([TargetLanguage](#target-language), default `'all'`)
 - `searchMethod`: Method to search with ([SearchMethod](#search-method), default `'exact'`)
 - `firstCategory`: Category to search by ([FirstCategory](#first-category)[], default `'all'`)
-- `secondCategory`: Category to sarch by ([SecondCategory](#second-category)[], default `'all'`)
+- `secondCategory`: Category to search by ([SecondCategory](#second-category)[], default `'all'`)
 - `vocabularyGrade`: The level of the vocabulary ([VocabularyGrade](#vocabulary-grade)[], default `'all'`)
 - `partOfSpeech`: The part of speech the term belongs to ([PartOfSpeech](#part-of-speech)[], default `'whole'`)
 - `multimediaInformation`: Multimedia information to return ([MultimediaInformation](#multimedia-information)[], default `'all'`)
@@ -43,14 +43,16 @@ Possible values = 'all' | 'english' | 'japanese' | 'french' | 'spanish' | 'arabi
 [Back to parameter list](#parameters)
 ### Search target type
 ```javascript
-Possible values = 'vocabulary' | 'meaning' | 'examples' | 'original' | 'pronunciation' | 'utilization' | 'utilization shorthand' | 'idiom' | 'proverb' | 'reference information'
+Possible values = 'vocabulary' | 'headword' | 'meaning' | 'examples' | 'original language' | 'pronunciation' | 'utilization' | 'utilization shorthand' | 'idiom' | 'proverb' | 'reference information'
 ```
+Note: 'vocabulary' and 'headword' are mapped to the same value
+
 [Back to parameter list](#parameters)
-### Request language
+### Target language
 ```javascript
-Possible values = 'all' | 'native language' | 'chinese' | 'chinese (simplified)' | 'unclear' | 'english' | 'greek' | 'dutch' | 'norwegian' | 'german' | 'latin' | 'russian' | 'romanian' | 'maori' | 'malay' | 'mongolian' | 'basque' | 'burmese' | 'vietnamese' | 'bulgarian' | 'sanskrit' | 'servo/croat' | 'swahili' | 'swedish' | 'arabic' | 'irish' | 'spanish' | 'uzbek' | 'ukrainian' | 'italian' | 'indonesian' | 'japanese' | 'chinese (traditional)' | 'czech' | 'cambodian' | 'quechua' | 'tagalog' | 'thai' | 'turkish' | 'tibetan' | 'persian' | 'portuguese' | 'polish' | 'french' | 'provencal' | 'finnish' | 'hungarian' | 'hebrew' | 'hindi' | 'other' | 'danish'
+Possible values = 'all' | 'native language' | 'chinese' | 'chinese (simplified)' | 'unclear' | 'english' | 'greek' | 'dutch' | 'norwegian' | 'german' | 'latin' | 'russian' | 'romanian' | 'maori' | 'malay' | 'mongolian' | 'basque' | 'burmese' | 'vietnamese' | 'bulgarian' | 'sanskrit' | 'servo'| 'croat' | 'swahili' | 'swedish' | 'arabic' | 'irish' | 'spanish' | 'uzbek' | 'ukrainian' | 'italian' | 'indonesian' | 'japanese' | 'chinese (traditional)' | 'czech' | 'cambodian' | 'quechua' | 'tagalog' | 'thai' | 'turkish' | 'tibetan' | 'persian' | 'portuguese' | 'polish' | 'french' | 'provencal' | 'finnish' | 'hungarian' | 'hebrew' | 'hindi' | 'other' | 'danish'
 ```
-Note: 'chinese' and 'chinese (simplified)' are mapped to the same value
+Note: 'chinese' and 'chinese (simplified)' are mapped to the same value, also 'servo' and 'croat' are mapped to the same value
 
 [Back to parameter list](#parameters)
 ### Search method
